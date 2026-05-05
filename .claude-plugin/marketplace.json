@@ -1,0 +1,23 @@
+{
+  "name": "autotasker",
+  "owner": {
+    "name": "Brandon Cavilee"
+  },
+  "metadata": {
+    "description": "AutoTasker — autonomous, phase-gated project agents for Claude Code",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "autonomous-project-agent",
+      "source": "./autonomous-project-agent",
+      "description": "End-to-end project agent: classifies, researches, plans, and ships projects through five gated phases with audits between each.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Brandon"
+      },
+      "category": "automation",
+      "keywords": ["agent", "project", "planning", "autonomous"]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "autonomous-project-agent",
+  "version": "1.0.0",
+  "description": "End-to-end project agent: classifies, researches, plans, and ships projects through five gated phases with audits between each.",
+  "author": {
+    "name": "Brandon"
+  }
+}
